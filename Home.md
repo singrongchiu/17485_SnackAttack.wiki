@@ -1,7 +1,5 @@
 Welcome to the 17485_SnackAttack wiki!
 
-Welcome to the 17485_SnackAttack wiki!
-
 Members include:  
 Alison Jin  
 Nila Shibu  
